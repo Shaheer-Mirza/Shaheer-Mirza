@@ -4,7 +4,7 @@
 
 ### Developer • Security enthusiast • Linux & DevOps learner
 
-<a href="https://github.com/Shaheer-Mirza"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"></a>
+<a href="https://github.com/Shaheer-Mirza"><img src="https://img.shields.io/badge/Github-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"></a>
 <a href="https://www.linkedin.com/in/shaheer--mirza/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"></a>
 <a href="https://github.com/Shaheer-Mirza?tab=following"><img src="https://img.shields.io/badge/Discover-My%20Network-7C3AED?style=for-the-badge&logo=github" alt="View who I follow"></a>
 
@@ -103,7 +103,8 @@ Currently   Exploring practical tools, automation, and ambitious experiments
 <tr>
 <td valign="top" width="25%"><p align="center"><img src="https://raw.githubusercontent.com/Shaheer-Mirza/Shaheer-Mirza/main/Achievements/Hack%20The%20Box/Labs/Redeemer/Redeemer.jpg" width="220" alt="Hack The Box Redeemer machine completion"></p><p align="center"><strong>Redeemer</strong></p></td>
 <td valign="top" width="25%"><p align="center"><img src="https://raw.githubusercontent.com/Shaheer-Mirza/Shaheer-Mirza/main/Achievements/Hack%20The%20Box/Labs/Sequel/Sequel.png" width="220" alt="Hack The Box Sequel machine completion"></p><p align="center"><strong>Sequel</strong></p></td>
-<td></td><td></td>
+<td valign="top" width="25%"><p align="center"><img src="https://raw.githubusercontent.com/Shaheer-Mirza/Shaheer-Mirza/main/Achievements/Hack%20The%20Box/Labs/Crocodile/Crocodile.png" width="220" alt="Hack The Box Crocodile machine completion"></p><p align="center"><strong>Crocodile</strong></p></td>
+<td valign="top" width="25%"><p align="center"><img src="https://raw.githubusercontent.com/Shaheer-Mirza/Shaheer-Mirza/main/Achievements/Hack%20The%20Box/Labs/Responder/Responder.png" width="220" alt="Hack The Box Responder machine completion"></p><p align="center"><strong>Responder</strong></p></td>
 </tr>
 </table>
 
@@ -120,6 +121,8 @@ Currently   Exploring practical tools, automation, and ambitious experiments
 - [Dancing write-up](Achievements/Hack%20The%20Box/Labs/Dancing/Dancing%20Write-up.pdf) · [certificate](Achievements/Hack%20The%20Box/Labs/Dancing/Dancing.pdf)
 - [Redeemer write-up](Achievements/Hack%20The%20Box/Labs/Redeemer/Redeemer%20Write-up.pdf) · [certificate](Achievements/Hack%20The%20Box/Labs/Redeemer/Redeemer.pdf)
 - [Sequel write-up](Achievements/Hack%20The%20Box/Labs/Sequel/Sequel%20Write-up.pdf) · [certificate](Achievements/Hack%20The%20Box/Labs/Sequel/Sequel.pdf)
+- [Crocodile write-up](Achievements/Hack%20The%20Box/Labs/Crocodile/Crocodile%20Write-up.pdf) · [certificate](Achievements/Hack%20The%20Box/Labs/Crocodile/Crocodile.pdf)
+- [Responder write-up](Achievements/Hack%20The%20Box/Labs/Responder/Responder%20Write-up.pdf) · [certificate](Achievements/Hack%20The%20Box/Labs/Responder/Responder.pdf)
 - [NASA Space Apps Challenge 2025 certificate](Achievements/NASA/Space%20Apps%20Challenge/2025/NASA%20Space%20Apps%20Challenge.pdf)
 - [NASA Space Apps Challenge 2026 certificate](Achievements/NASA/Space%20Apps%20Challenge/2026/NASA%20Space%20Apps%20Challenge%202026.pdf)
 
